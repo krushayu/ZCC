@@ -1,0 +1,1131 @@
+[
+  {
+    "id": "dca",
+    "title": "DCA",
+    "fullTitle": "Diploma in Computer Applications",
+    "duration": "6 Months",
+    "icon": "fa-laptop",
+    "color": "#74348F",
+    "fee": "PKR 8,000 / Month",
+    "totalFee": "PKR 48,000",
+    "level": "Beginner",
+    "certification": "Government Recognized Diploma",
+    "language": "English/Hindi",
+    "mode": "Offline",
+    "seats": "30 per batch",
+    "description": "Diploma in Computer Applications (DCA) is a comprehensive 6-month program designed to equip students with essential computer skills. From basic operations to advanced office applications, this course prepares students for a wide range of computer-related job roles in offices, banks, schools, and businesses.",
+    "objectives": [
+      "Understand fundamental computer concepts and operations",
+      "Master Microsoft Office Suite including Word, Excel, PowerPoint",
+      "Learn internet browsing, email communication and digital tools",
+      "Develop basic database management skills",
+      "Gain hands-on experience with real-world projects",
+      "Prepare for entry-level IT jobs and office roles"
+    ],
+    "eligibility": "Matriculation (10th Grade) or equivalent. No prior computer knowledge required.",
+    "careerProspects": [
+      "Data Entry Operator",
+      "Office Assistant",
+      "Computer Operator",
+      "Administrative Assistant",
+      "Bank Clerk",
+      "School/College Lab Assistant"
+    ],
+    "syllabus": [
+      {
+        "month": "Month 1",
+        "title": "Computer Fundamentals",
+        "topics": [
+          "Introduction to Computers — History & Evolution",
+          "Hardware Components: CPU, RAM, ROM, Storage Devices",
+          "Software Types: System & Application Software",
+          "Operating System — Windows 10/11 Basics",
+          "File & Folder Management",
+          "Keyboard Shortcuts & Typing Practice",
+          "Basic Troubleshooting"
+        ]
+      },
+      {
+        "month": "Month 2",
+        "title": "Microsoft Word",
+        "topics": [
+          "Word Processing Concepts",
+          "Document Formatting: Fonts, Paragraphs, Styles",
+          "Tables, Columns and Borders",
+          "Headers, Footers and Page Numbering",
+          "Mail Merge and Templates",
+          "Track Changes and Comments",
+          "Printing and PDF Export"
+        ]
+      },
+      {
+        "month": "Month 3",
+        "title": "Microsoft Excel",
+        "topics": [
+          "Spreadsheet Fundamentals",
+          "Data Entry, Formatting and Sorting",
+          "Formulas: SUM, AVERAGE, IF, VLOOKUP, HLOOKUP",
+          "Charts and Graphs",
+          "Pivot Tables",
+          "Conditional Formatting",
+          "Data Validation and Protection"
+        ]
+      },
+      {
+        "month": "Month 4",
+        "title": "Microsoft PowerPoint & Access",
+        "topics": [
+          "Presentation Design Principles",
+          "Slide Layouts, Themes and Transitions",
+          "Inserting Media: Images, Videos, Charts",
+          "Animations and Custom Slide Shows",
+          "Introduction to MS Access",
+          "Creating Tables, Queries and Forms in Access",
+          "Basic Reports in Access"
+        ]
+      },
+      {
+        "month": "Month 5",
+        "title": "Internet & Digital Tools",
+        "topics": [
+          "Internet Basics and Web Browsers",
+          "Email Communication (Gmail, Outlook)",
+          "Google Workspace: Docs, Sheets, Drive",
+          "Video Conferencing: Zoom, Google Meet",
+          "Online Research and Digital Safety",
+          "Social Media for Professionals",
+          "Introduction to Cloud Storage"
+        ]
+      },
+      {
+        "month": "Month 6",
+        "title": "Project & Revision",
+        "topics": [
+          "Practical Revision of All Modules",
+          "Real-World Project: Office Management System",
+          "Resume & CV Creation in MS Word",
+          "Mock Tests and Practice Exams",
+          "Presentation of Final Project",
+          "Career Guidance Session",
+          "Certification Exam Preparation"
+        ]
+      }
+    ],
+    "roadmap": [
+      { "step": 1, "title": "Enroll & Orientation", "desc": "Meet your trainer, get course materials, set up your workstation" },
+      { "step": 2, "title": "Computer Basics", "desc": "Master hardware, OS, and file management" },
+      { "step": 3, "title": "MS Office Suite", "desc": "Word, Excel, PowerPoint, Access — complete proficiency" },
+      { "step": 4, "title": "Internet & Digital Tools", "desc": "Email, Google Workspace, cloud tools" },
+      { "step": 5, "title": "Final Project", "desc": "Build a real-world office management project" },
+      { "step": 6, "title": "Certification", "desc": "Appear in exam and receive government-recognized diploma" }
+    ]
+  },
+  {
+    "id": "adca",
+    "title": "ADCA",
+    "fullTitle": "Advanced Diploma in Computer Applications",
+    "duration": "12 Months",
+    "icon": "fa-desktop",
+    "color": "#7C3899",
+    "fee": "PKR 9,000 / Month",
+    "totalFee": "PKR 1,08,000",
+    "level": "Intermediate",
+    "certification": "Government Recognized Advanced Diploma",
+    "language": "English/Hindi",
+    "mode": "Offline",
+    "seats": "25 per batch",
+    "description": "Advanced Diploma in Computer Applications (ADCA) is a 12-month in-depth program covering all DCA topics plus advanced programming, database systems, web development, and networking. This is the most comprehensive diploma for those seeking professional IT careers.",
+    "objectives": [
+      "Master all DCA-level computer skills",
+      "Learn programming fundamentals with C and Python",
+      "Understand database management with MySQL",
+      "Develop basic web pages using HTML, CSS, JavaScript",
+      "Gain knowledge of computer networking basics",
+      "Prepare for professional IT roles and higher studies"
+    ],
+    "eligibility": "Matriculation or Intermediate. Basic computer knowledge preferred.",
+    "careerProspects": [
+      "Junior Software Developer",
+      "Web Designer",
+      "Database Administrator (Junior)",
+      "Network Support Technician",
+      "IT Support Executive",
+      "Computer Teacher / Trainer"
+    ],
+    "syllabus": [
+      {
+        "month": "Month 1-2",
+        "title": "Computer Fundamentals + MS Office",
+        "topics": [
+          "All DCA Module 1-4 topics at advanced level",
+          "Advanced MS Word: Macros, Forms, Mail Merge",
+          "Advanced Excel: VBA Basics, Complex Formulas",
+          "Advanced PowerPoint: Interactive Presentations",
+          "MS Publisher for Desktop Publishing"
+        ]
+      },
+      {
+        "month": "Month 3-4",
+        "title": "Programming Fundamentals (C Language)",
+        "topics": [
+          "Introduction to Programming & Algorithms",
+          "C Language: Data Types, Variables, Operators",
+          "Control Structures: if/else, loops",
+          "Functions and Recursion",
+          "Arrays and Strings",
+          "Pointers and Memory Management",
+          "File Handling in C"
+        ]
+      },
+      {
+        "month": "Month 5-6",
+        "title": "Python Programming",
+        "topics": [
+          "Python Syntax and Data Types",
+          "Control Flow and Functions",
+          "Lists, Tuples, Dictionaries",
+          "File I/O and Exception Handling",
+          "Object-Oriented Programming",
+          "Python Libraries: NumPy, Pandas Intro",
+          "Mini Projects in Python"
+        ]
+      },
+      {
+        "month": "Month 7-8",
+        "title": "Database Management (MySQL)",
+        "topics": [
+          "Database Concepts and RDBMS",
+          "MySQL Installation and Setup",
+          "DDL: CREATE, ALTER, DROP",
+          "DML: SELECT, INSERT, UPDATE, DELETE",
+          "Joins, Subqueries, Views",
+          "Stored Procedures and Triggers",
+          "Database Design and Normalization"
+        ]
+      },
+      {
+        "month": "Month 9-10",
+        "title": "Web Development Basics",
+        "topics": [
+          "HTML5: Structure and Semantic Tags",
+          "CSS3: Styling, Flexbox, Grid",
+          "JavaScript: DOM Manipulation, Events",
+          "Responsive Design with Bootstrap",
+          "Forms and Validation",
+          "Introduction to PHP",
+          "Connecting HTML Forms to MySQL"
+        ]
+      },
+      {
+        "month": "Month 11-12",
+        "title": "Networking + Final Project",
+        "topics": [
+          "Computer Networks: LAN, WAN, Protocols",
+          "IP Addressing and Subnetting Basics",
+          "Network Troubleshooting",
+          "Cybersecurity Fundamentals",
+          "Final Project: Complete Web Application",
+          "Portfolio Creation",
+          "Certification Exam"
+        ]
+      }
+    ],
+    "roadmap": [
+      { "step": 1, "title": "Foundation Phase", "desc": "Computer basics, MS Office advanced" },
+      { "step": 2, "title": "Programming Phase", "desc": "C Language & Python fundamentals" },
+      { "step": 3, "title": "Database Phase", "desc": "MySQL and database design" },
+      { "step": 4, "title": "Web Development Phase", "desc": "HTML, CSS, JS, Bootstrap" },
+      { "step": 5, "title": "Networking Phase", "desc": "Networks and cybersecurity basics" },
+      { "step": 6, "title": "Project & Certification", "desc": "Final project, portfolio, diploma exam" }
+    ]
+  },
+  {
+    "id": "tally-prime",
+    "title": "Tally Prime",
+    "fullTitle": "Tally Prime — Professional Accounting Software",
+    "duration": "4 Months",
+    "icon": "fa-chart-bar",
+    "color": "#E11D48",
+    "fee": "PKR 7,000 / Month",
+    "totalFee": "PKR 28,000",
+    "level": "Beginner to Intermediate",
+    "certification": "Tally Education Pvt. Ltd. Certificate",
+    "language": "English/Hindi",
+    "mode": "Offline",
+    "seats": "20 per batch",
+    "description": "Tally Prime is the industry's leading accounting software course. This 4-month program covers everything from basic bookkeeping to advanced GST compliance, payroll management, inventory control, and financial reporting — skills that are in very high demand in every business.",
+    "objectives": [
+      "Understand accounting fundamentals and bookkeeping",
+      "Master Tally Prime interface and configuration",
+      "Manage GST returns and compliance",
+      "Handle inventory and stock management",
+      "Process payroll and salary management",
+      "Generate financial reports and audit trails"
+    ],
+    "eligibility": "10th Pass. Basic understanding of accounts is helpful but not required.",
+    "careerProspects": [
+      "Accountant",
+      "Tally Operator",
+      "GST Practitioner",
+      "Accounts Assistant",
+      "Audit Clerk",
+      "Finance Assistant in SMEs"
+    ],
+    "syllabus": [
+      {
+        "month": "Month 1",
+        "title": "Accounting Fundamentals & Tally Basics",
+        "topics": [
+          "Basics of Accounting: Debit, Credit, Ledger",
+          "Types of Accounts: Personal, Real, Nominal",
+          "Introduction to Tally Prime — Installation & Setup",
+          "Company Creation and Configuration",
+          "Creating Ledgers and Groups",
+          "Voucher Entry: Payment, Receipt, Journal",
+          "Day Book and Trial Balance"
+        ]
+      },
+      {
+        "month": "Month 2",
+        "title": "GST & Taxation",
+        "topics": [
+          "Introduction to GST — Concepts & Types",
+          "GST Configuration in Tally",
+          "Sales and Purchase with GST",
+          "GST Returns: GSTR-1, GSTR-3B",
+          "Input Tax Credit (ITC)",
+          "Tax Deducted at Source (TDS)",
+          "GST Reports and Reconciliation"
+        ]
+      },
+      {
+        "month": "Month 3",
+        "title": "Inventory & Banking",
+        "topics": [
+          "Inventory Management Setup",
+          "Stock Groups, Items and Units",
+          "Purchase and Sales Orders",
+          "Stock Valuation Methods",
+          "Bank Reconciliation Statement",
+          "Multi-Currency Transactions",
+          "Budgeting and Scenarios"
+        ]
+      },
+      {
+        "month": "Month 4",
+        "title": "Payroll, Reports & Project",
+        "topics": [
+          "Payroll Module: Employee Setup",
+          "Salary Structures and Pay Heads",
+          "Provident Fund (PF) and ESI",
+          "Payslip Generation",
+          "Financial Statements: P&L, Balance Sheet",
+          "Audit Features and Data Security",
+          "Final Project: Complete Business Accounting"
+        ]
+      }
+    ],
+    "roadmap": [
+      { "step": 1, "title": "Accounting Basics", "desc": "Learn fundamental bookkeeping and accounting principles" },
+      { "step": 2, "title": "Tally Setup", "desc": "Install and configure Tally Prime for a business" },
+      { "step": 3, "title": "GST Mastery", "desc": "Handle all GST transactions and return filings" },
+      { "step": 4, "title": "Inventory & Banking", "desc": "Manage stock, orders, and bank reconciliation" },
+      { "step": 5, "title": "Payroll", "desc": "Process salaries, PF, ESI for employees" },
+      { "step": 6, "title": "Final Project & Certification", "desc": "Complete business accounting project and get certified" }
+    ]
+  },
+  {
+    "id": "web-development",
+    "title": "Web Development",
+    "fullTitle": "Full Stack Web Development",
+    "duration": "6 Months",
+    "icon": "fa-globe",
+    "color": "#64267E",
+    "fee": "PKR 10,000 / Month",
+    "totalFee": "PKR 60,000",
+    "level": "Beginner to Advanced",
+    "certification": "Zenith Academy Full Stack Web Development Certificate",
+    "language": "English/Hindi",
+    "mode": "Offline + Online Resources",
+    "seats": "20 per batch",
+    "description": "Full Stack Web Development is a 6-month intensive program covering modern frontend and backend technologies. Students learn HTML, CSS, JavaScript, React, Node.js, Express, and MongoDB to build complete, deployable web applications from scratch.",
+    "objectives": [
+      "Build responsive frontends with HTML, CSS, Bootstrap",
+      "Write interactive JavaScript and understand ES6+",
+      "Develop dynamic UIs with React.js",
+      "Build REST APIs with Node.js and Express.js",
+      "Manage databases with MongoDB and MySQL",
+      "Deploy web applications on live servers"
+    ],
+    "eligibility": "Intermediate / FA. Basic computer knowledge required. Logical thinking skills preferred.",
+    "careerProspects": [
+      "Frontend Developer",
+      "Backend Developer",
+      "Full Stack Developer",
+      "React Developer",
+      "Node.js Developer",
+      "Freelance Web Developer"
+    ],
+    "syllabus": [
+      {
+        "month": "Month 1",
+        "title": "HTML5 & CSS3",
+        "topics": [
+          "HTML5 Structure, Semantic Tags",
+          "Forms, Tables and Media Elements",
+          "CSS3 Selectors, Box Model",
+          "Flexbox Layout System",
+          "CSS Grid Layout",
+          "CSS Animations and Transitions",
+          "Responsive Design with Media Queries"
+        ]
+      },
+      {
+        "month": "Month 2",
+        "title": "Bootstrap 5 & JavaScript Basics",
+        "topics": [
+          "Bootstrap 5 Grid System",
+          "Bootstrap Components: Navbar, Cards, Modals",
+          "JavaScript Fundamentals: Variables, Data Types",
+          "Control Structures, Functions, Scope",
+          "Arrays and Objects",
+          "DOM Manipulation",
+          "Events and Event Listeners"
+        ]
+      },
+      {
+        "month": "Month 3",
+        "title": "Advanced JavaScript & ES6+",
+        "topics": [
+          "ES6+: Arrow Functions, Destructuring",
+          "Promises, Async/Await",
+          "Fetch API and AJAX",
+          "Local Storage and Session Storage",
+          "JavaScript Modules",
+          "Error Handling",
+          "Mini Project: Interactive Web App"
+        ]
+      },
+      {
+        "month": "Month 4",
+        "title": "React.js",
+        "topics": [
+          "React Fundamentals: JSX, Components",
+          "Props and State Management",
+          "React Hooks: useState, useEffect",
+          "React Router for Navigation",
+          "Context API",
+          "API Integration in React",
+          "Building a Full React Project"
+        ]
+      },
+      {
+        "month": "Month 5",
+        "title": "Node.js, Express & Database",
+        "topics": [
+          "Node.js Fundamentals and npm",
+          "Express.js: Routes and Middleware",
+          "REST API Development",
+          "MongoDB with Mongoose",
+          "Authentication: JWT and Sessions",
+          "MySQL with Node.js",
+          "CRUD Application Backend"
+        ]
+      },
+      {
+        "month": "Month 6",
+        "title": "Full Stack Project & Deployment",
+        "topics": [
+          "Connecting React Frontend to Node Backend",
+          "Full Stack Project: E-Commerce / Blog / Portfolio",
+          "GitHub Version Control",
+          "Deployment on Vercel / Netlify / Render",
+          "Domain and Hosting Setup",
+          "Portfolio Building",
+          "Interview Preparation"
+        ]
+      }
+    ],
+    "roadmap": [
+      { "step": 1, "title": "HTML & CSS", "desc": "Build the structure and styling of web pages" },
+      { "step": 2, "title": "Bootstrap & JS", "desc": "Make pages responsive and interactive" },
+      { "step": 3, "title": "Advanced JS", "desc": "ES6+, async programming, API calls" },
+      { "step": 4, "title": "React.js", "desc": "Build modern dynamic frontend applications" },
+      { "step": 5, "title": "Backend (Node + DB)", "desc": "Server, APIs, database integration" },
+      { "step": 6, "title": "Deploy & Portfolio", "desc": "Launch live project and build portfolio" }
+    ]
+  },
+  {
+    "id": "python-programming",
+    "title": "Python Programming",
+    "fullTitle": "Python Programming — From Basics to Advanced",
+    "duration": "3 Months",
+    "icon": "fa-code",
+    "color": "#74348F",
+    "fee": "PKR 8,500 / Month",
+    "totalFee": "PKR 25,500",
+    "level": "Beginner to Intermediate",
+    "certification": "Zenith Academy Python Programming Certificate",
+    "language": "English/Hindi",
+    "mode": "Offline + Online Resources",
+    "seats": "25 per batch",
+    "description": "Python is the world's most popular programming language. This 3-month course takes you from zero to writing real Python programs covering data structures, OOP, file handling, web scraping, and an introduction to data science libraries — perfect for beginners and career switchers.",
+    "objectives": [
+      "Understand core Python syntax and programming logic",
+      "Work with Python data structures effectively",
+      "Apply Object-Oriented Programming (OOP) concepts",
+      "Handle files and exceptions in Python",
+      "Build small automation and scripting tools",
+      "Get introduced to data science with NumPy and Pandas"
+    ],
+    "eligibility": "Matriculation or above. No prior programming experience required.",
+    "careerProspects": [
+      "Python Developer (Junior)",
+      "Data Analyst",
+      "Automation Engineer",
+      "Backend Developer",
+      "Machine Learning Engineer (Entry)",
+      "Freelance Python Developer"
+    ],
+    "syllabus": [
+      {
+        "month": "Month 1",
+        "title": "Python Fundamentals",
+        "topics": [
+          "Python Setup: Installation, IDE (VS Code, PyCharm)",
+          "Variables, Data Types: int, float, str, bool",
+          "Operators: Arithmetic, Comparison, Logical",
+          "Control Flow: if, elif, else",
+          "Loops: for, while, break, continue",
+          "Functions: Definition, Parameters, Return",
+          "Recursion Basics"
+        ]
+      },
+      {
+        "month": "Month 2",
+        "title": "Data Structures & OOP",
+        "topics": [
+          "Lists: Indexing, Slicing, Methods",
+          "Tuples and Sets",
+          "Dictionaries: Keys, Values, Methods",
+          "Comprehensions: List, Dict",
+          "OOP: Classes and Objects",
+          "Inheritance, Encapsulation, Polymorphism",
+          "File Handling: read(), write(), append()",
+          "Exception Handling: try/except/finally"
+        ]
+      },
+      {
+        "month": "Month 3",
+        "title": "Libraries, Projects & Data Science Intro",
+        "topics": [
+          "Python Modules and Packages",
+          "Regular Expressions",
+          "Web Scraping with BeautifulSoup",
+          "NumPy: Arrays and Operations",
+          "Pandas: DataFrames and Data Analysis",
+          "Matplotlib: Data Visualization",
+          "Final Project: Automation / Data Analysis Script",
+          "Certification Exam"
+        ]
+      }
+    ],
+    "roadmap": [
+      { "step": 1, "title": "Setup & Basics", "desc": "Install Python, write first programs, understand syntax" },
+      { "step": 2, "title": "Control Flow & Functions", "desc": "Master loops, conditions, and reusable functions" },
+      { "step": 3, "title": "Data Structures", "desc": "Lists, tuples, dicts — Python's core containers" },
+      { "step": 4, "title": "OOP & File Handling", "desc": "Object-oriented design and working with files" },
+      { "step": 5, "title": "Libraries", "desc": "NumPy, Pandas, Matplotlib, BeautifulSoup" },
+      { "step": 6, "title": "Final Project", "desc": "Build a real-world automation or data analysis project" }
+    ]
+  },
+  {
+    "id": "graphic-design",
+    "title": "Graphic Design",
+    "fullTitle": "Professional Graphic Design",
+    "duration": "4 Months",
+    "icon": "fa-paint-brush",
+    "color": "#7C3899",
+    "fee": "PKR 8,000 / Month",
+    "totalFee": "PKR 32,000",
+    "level": "Beginner to Professional",
+    "certification": "Zenith Academy Graphic Design Certificate",
+    "language": "English/Hindi",
+    "mode": "Offline",
+    "seats": "20 per batch",
+    "description": "Professional Graphic Design is a 4-month creative course covering Adobe Photoshop, Illustrator, and CorelDRAW. Students learn visual design principles, brand identity, social media graphics, print design, and build a strong portfolio for freelance or agency work.",
+    "objectives": [
+      "Master Adobe Photoshop for photo editing and compositing",
+      "Use Adobe Illustrator for vector graphics and logo design",
+      "Learn CorelDRAW for print and layout design",
+      "Understand design principles: color, typography, composition",
+      "Create brand identities, social media posts, banners",
+      "Build a professional design portfolio"
+    ],
+    "eligibility": "Matriculation or above. Creativity and interest in visual arts preferred.",
+    "careerProspects": [
+      "Graphic Designer",
+      "Logo Designer",
+      "Social Media Designer",
+      "Brand Identity Designer",
+      "Print Designer",
+      "Freelance Designer"
+    ],
+    "syllabus": [
+      {
+        "month": "Month 1",
+        "title": "Design Principles & Photoshop",
+        "topics": [
+          "Elements of Design: Line, Shape, Color, Space",
+          "Color Theory: RGB, CMYK, Color Psychology",
+          "Typography Fundamentals",
+          "Adobe Photoshop Interface",
+          "Selection Tools, Layers and Masks",
+          "Photo Retouching and Manipulation",
+          "Photo Compositing"
+        ]
+      },
+      {
+        "month": "Month 2",
+        "title": "Adobe Illustrator & Vector Design",
+        "topics": [
+          "Illustrator Interface and Tools",
+          "Shapes, Paths and Pen Tool",
+          "Typography in Illustrator",
+          "Logo Design Principles",
+          "Creating Brand Logos from Scratch",
+          "Icons and Illustrations",
+          "Exporting for Web and Print"
+        ]
+      },
+      {
+        "month": "Month 3",
+        "title": "CorelDRAW & Print Design",
+        "topics": [
+          "CorelDRAW Interface",
+          "Brochure and Flyer Design",
+          "Business Card and Letterhead",
+          "Banner and Poster Design",
+          "Page Layout for Print",
+          "Working with Bleeds and Margins",
+          "Print-Ready File Preparation"
+        ]
+      },
+      {
+        "month": "Month 4",
+        "title": "Branding, Social Media & Portfolio",
+        "topics": [
+          "Brand Identity Design Process",
+          "Style Guides and Brand Guidelines",
+          "Social Media Post Designs (Instagram, Facebook)",
+          "YouTube Thumbnails and Channel Art",
+          "UI/UX Design Introduction (Figma Basics)",
+          "Portfolio Building — Behance / PDF",
+          "Freelancing on Fiverr / Upwork — Getting Started"
+        ]
+      }
+    ],
+    "roadmap": [
+      { "step": 1, "title": "Design Fundamentals", "desc": "Color, typography, composition principles" },
+      { "step": 2, "title": "Photoshop Mastery", "desc": "Photo editing, retouching, compositing" },
+      { "step": 3, "title": "Illustrator & Logo Design", "desc": "Vector graphics and brand logo creation" },
+      { "step": 4, "title": "Print Design (CorelDRAW)", "desc": "Brochures, banners, business cards" },
+      { "step": 5, "title": "Branding & Social Media", "desc": "Complete brand identities and digital graphics" },
+      { "step": 6, "title": "Portfolio & Freelancing", "desc": "Build portfolio and start earning online" }
+    ]
+  },
+  {
+    "id": "digital-marketing",
+    "title": "Digital Marketing",
+    "fullTitle": "Digital Marketing — Complete Course",
+    "duration": "3 Months",
+    "icon": "fa-chart-line",
+    "color": "#74348F",
+    "fee": "PKR 9,000 / Month",
+    "totalFee": "PKR 27,000",
+    "level": "Beginner to Professional",
+    "certification": "Zenith Academy Digital Marketing Certificate",
+    "language": "English/Hindi",
+    "mode": "Offline",
+    "seats": "20 per batch",
+    "description": "Digital Marketing is a 3-month comprehensive course covering SEO, social media marketing, Google Ads, email marketing, content marketing, and analytics. Students learn to create and execute complete digital marketing strategies for businesses.",
+    "objectives": [
+      "Understand digital marketing fundamentals and strategy",
+      "Master SEO techniques for organic traffic growth",
+      "Run successful Google Ads and social media campaigns",
+      "Create engaging content marketing strategies",
+      "Analyze data with Google Analytics",
+      "Build a complete digital marketing portfolio"
+    ],
+    "eligibility": "Matriculation or above. Basic computer knowledge and internet skills preferred.",
+    "careerProspects": [
+      "Digital Marketing Specialist",
+      "SEO Expert",
+      "Social Media Manager",
+      "PPC Specialist",
+      "Content Marketing Manager",
+      "Freelance Digital Marketer"
+    ],
+    "syllabus": [
+      {
+        "month": "Month 1",
+        "title": "Digital Marketing Fundamentals & SEO",
+        "topics": [
+          "Introduction to Digital Marketing",
+          "Types of Digital Marketing",
+          "Website Planning and Creation (WordPress)",
+          "On-Page SEO: Keywords, Meta Tags, Content",
+          "Off-Page SEO: Backlinks, Link Building",
+          "Technical SEO: Site Speed, Mobile Optimization",
+          "SEO Tools: Google Search Console, Ahrefs"
+        ]
+      },
+      {
+        "month": "Month 2",
+        "title": "Google Ads & Social Media Marketing",
+        "topics": [
+          "Introduction to Google Ads (PPC)",
+          "Google Ads Campaign Setup",
+          "Keyword Research for Ads",
+          "Display Ads and Remarketing",
+          "Facebook & Instagram Ads Setup",
+          "Ad Creatives: Copywriting and Visuals",
+          "Ad Budgeting and ROI Analysis"
+        ]
+      },
+      {
+        "month": "Month 3",
+        "title": "Content Marketing, Email & Analytics",
+        "topics": [
+          "Content Marketing Strategy",
+          "Blog Writing and Content Creation",
+          "Email Marketing: Mailchimp, GetResponse",
+          "Marketing Automation",
+          "Google Analytics: Setup and Analysis",
+          "Data Interpretation and Reporting",
+          "Final Project: Complete Marketing Strategy"
+        ]
+      }
+    ],
+    "roadmap": [
+      { "step": 1, "title": "Digital Marketing Basics", "desc": "Learn core concepts and strategy" },
+      { "step": 2, "title": "SEO Mastery", "desc": "On-page, off-page, and technical SEO" },
+      { "step": 3, "title": "Paid Advertising", "desc": "Google Ads and social media ads" },
+      { "step": 4, "title": "Content & Email", "desc": "Content creation and email marketing" },
+      { "step": 5, "title": "Analytics & Reporting", "desc": "Google Analytics and data analysis" },
+      { "step": 6, "title": "Final Project", "desc": "Create a complete digital marketing strategy" }
+    ]
+  },
+  {
+    "id": "video-editing",
+    "title": "Video Editing",
+    "fullTitle": "Professional Video Editing",
+    "duration": "4 Months",
+    "icon": "fa-video",
+    "color": "#E11D48",
+    "fee": "PKR 8,000 / Month",
+    "totalFee": "PKR 32,000",
+    "level": "Beginner to Professional",
+    "certification": "Zenith Academy Video Editing Certificate",
+    "language": "English/Hindi",
+    "mode": "Offline",
+    "seats": "15 per batch",
+    "description": "Professional Video Editing is a 4-month course teaching Adobe Premiere Pro, After Effects, and DaVinci Resolve. Students learn cutting, transitions, effects, color grading, audio editing, motion graphics, and create professional videos for YouTube, social media, and film.",
+    "objectives": [
+      "Master Adobe Premiere Pro for video cutting and assembly",
+      "Use After Effects for motion graphics and VFX",
+      "Apply color grading with DaVinci Resolve",
+      "Edit audio and mix soundtracks",
+      "Create professional YouTube videos and reels",
+      "Build a showreel and portfolio"
+    ],
+    "eligibility": "Matriculation or above. Creative mindset and attention to detail preferred.",
+    "careerProspects": [
+      "Video Editor",
+      "Motion Graphics Designer",
+      "YouTube Video Editor",
+      "Content Creator",
+      "Film Editor",
+      "Freelance Video Editor"
+    ],
+    "syllabus": [
+      {
+        "month": "Month 1",
+        "title": "Adobe Premiere Pro",
+        "topics": [
+          "Premiere Pro Interface",
+          "Importing and Organizing Footage",
+          "Basic Editing: Cutting and Trimming",
+          "Transitions and Effects",
+          "Audio Editing: Levels, Effects, Mixing",
+          "Color Correction Basics",
+          "Exporting for Different Platforms"
+        ]
+      },
+      {
+        "month": "Month 2",
+        "title": "After Effects & Motion Graphics",
+        "topics": [
+          "After Effects Interface",
+          "Composition and Layers",
+          "Keyframes and Animation",
+          "Text Animations and Titles",
+          "Motion Graphics Templates",
+          "Rotoscoping and Masking",
+          "3D Effects in After Effects"
+        ]
+      },
+      {
+        "month": "Month 3",
+        "title": "DaVinci Resolve & Color Grading",
+        "topics": [
+          "DaVinci Resolve Interface",
+          "Importing and Organizing",
+          "Color Correction vs Color Grading",
+          "Primary Color Grading",
+          "Secondary Color Grading",
+          "LUTs and Custom Grades",
+          "Exporting Color-Graded Video"
+        ]
+      },
+      {
+        "month": "Month 4",
+        "title": "Advanced Techniques & Portfolio",
+        "topics": [
+          "Advanced Visual Effects",
+          "Sound Design and Mixing",
+          "Creating YouTube Videos",
+          "Creating Short Films/Documentaries",
+          "Multi-Cam Editing",
+          "Portfolio and Showreel Creation",
+          "Freelancing and Getting Clients"
+        ]
+      }
+    ],
+    "roadmap": [
+      { "step": 1, "title": "Premiere Pro", "desc": "Master video cutting and assembly" },
+      { "step": 2, "title": "After Effects", "desc": "Motion graphics and visual effects" },
+      { "step": 3, "title": "DaVinci Resolve", "desc": "Professional color grading" },
+      { "step": 4, "title": "Audio & Sound Design", "desc": "Mix and enhance audio" },
+      { "step": 5, "title": "Advanced Techniques", "desc": "VFX, multi-cam, complex edits" },
+      { "step": 6, "title": "Portfolio & Freelancing", "desc": "Build showreel and start earning" }
+    ]
+  },
+  {
+    "id": "microsoft-office",
+    "title": "MS Office",
+    "fullTitle": "Microsoft Office Specialist",
+    "duration": "3 Months",
+    "icon": "fa-file-word",
+    "color": "#7C3899",
+    "fee": "PKR 6,000 / Month",
+    "totalFee": "PKR 18,000",
+    "level": "Beginner",
+    "certification": "Zenith Academy MS Office Certificate",
+    "language": "English/Hindi",
+    "mode": "Offline",
+    "seats": "30 per batch",
+    "description": "Microsoft Office Specialist is a 3-month course covering Word, Excel, PowerPoint, and Outlook in depth. Students become proficient in office productivity tools essential for any professional job role in modern workplaces.",
+    "objectives": [
+      "Master Microsoft Word for professional documents",
+      "Excel expert: formulas, pivot tables, data analysis",
+      "Create stunning presentations with PowerPoint",
+      "Manage emails and calendars with Outlook",
+      "Work collaboratively with Office 365",
+      "Prepare for Microsoft Office Specialist Certification"
+    ],
+    "eligibility": "Matriculation or above. Basic typing skills preferred.",
+    "careerProspects": [
+      "Office Assistant",
+      "Administrative Assistant",
+      "Data Entry Operator",
+      "Executive Assistant",
+      "Secretary",
+      "Administrative Officer"
+    ],
+    "syllabus": [
+      {
+        "month": "Month 1",
+        "title": "Microsoft Word",
+        "topics": [
+          "Word Interface and Navigation",
+          "Document Creation and Formatting",
+          "Styles and Templates",
+          "Tables and Columns",
+          "Mail Merge and Labels",
+          "Track Changes and Review",
+          "Advanced Features: Macros, Forms"
+        ]
+      },
+      {
+        "month": "Month 2",
+        "title": "Microsoft Excel",
+        "topics": [
+          "Excel Interface and Navigation",
+          "Data Entry and Formatting",
+          "Formulas: SUM, AVERAGE, COUNT",
+          "Advanced Formulas: IF, VLOOKUP, INDEX/MATCH",
+          "Pivot Tables and Charts",
+          "Data Analysis Tools",
+          "Excel Shortcuts and Productivity Tips"
+        ]
+      },
+      {
+        "month": "Month 3",
+        "title": "PowerPoint & Outlook",
+        "topics": [
+          "PowerPoint Interface and Navigation",
+          "Creating Presentations",
+          "Design and Themes",
+          "Animations and Transitions",
+          "Presentations Tips and Tricks",
+          "Outlook: Email Management",
+          "Calendar, Contacts, and Tasks"
+        ]
+      }
+    ],
+    "roadmap": [
+      { "step": 1, "title": "MS Word", "desc": "Professional document creation" },
+      { "step": 2, "title": "MS Excel", "desc": "Data analysis and formulas" },
+      { "step": 3, "title": "MS PowerPoint", "desc": "Creating impactful presentations" },
+      { "step": 4, "title": "MS Outlook", "desc": "Email and calendar management" },
+      { "step": 5, "title": "Office 365", "desc": "Cloud collaboration" },
+      { "step": 6, "title": "Certification", "desc": "Get MOS certified" }
+    ]
+  },
+  {
+    "id": "mobile-app-development",
+    "title": "App Development",
+    "fullTitle": "Mobile App Development (Android & iOS)",
+    "duration": "6 Months",
+    "icon": "fa-mobile-alt",
+    "color": "#74348F",
+    "fee": "PKR 10,000 / Month",
+    "totalFee": "PKR 60,000",
+    "level": "Intermediate to Advanced",
+    "certification": "Zenith Academy Mobile App Development Certificate",
+    "language": "English/Hindi",
+    "mode": "Offline + Online",
+    "seats": "20 per batch",
+    "description": "Mobile App Development is a 6-month course covering React Native and Flutter for cross-platform development. Students learn to build, test, and deploy Android and iOS apps with real-world functionality and UI/UX best practices.",
+    "objectives": [
+      "Understand mobile app development principles",
+      "Build cross-platform apps with React Native",
+      "Develop apps with Flutter",
+      "Implement state management and navigation",
+      "Connect apps to backend APIs and databases",
+      "Publish apps on Google Play Store and Apple App Store"
+    ],
+    "eligibility": "Intermediate / FA. Basic programming knowledge preferred.",
+    "careerProspects": [
+      "Mobile App Developer",
+      "React Native Developer",
+      "Flutter Developer",
+      "Android Developer",
+      "iOS Developer",
+      "Freelance App Developer"
+    ],
+    "syllabus": [
+      {
+        "month": "Month 1-2",
+        "title": "React Native Basics",
+        "topics": [
+          "React Native Setup and Environment",
+          "Components and Props",
+          "State and Lifecycle",
+          "Styling with Flexbox",
+          "Navigation and Routing",
+          "Handling User Input",
+          "Debugging and Testing"
+        ]
+      },
+      {
+        "month": "Month 3-4",
+        "title": "Advanced React Native",
+        "topics": [
+          "State Management (Redux, Context)",
+          "API Integration with Fetch/Axios",
+          "Firebase Integration",
+          "Push Notifications",
+          "Camera and Media Access",
+          "Maps and Geolocation",
+          "Deployment and App Store Submission"
+        ]
+      },
+      {
+        "month": "Month 5-6",
+        "title": "Flutter & Final Project",
+        "topics": [
+          "Flutter Setup and Environment",
+          "Widgets and Layouts",
+          "State Management in Flutter",
+          "Flutter with Firebase",
+          "Creating UI/UX with Flutter",
+          "Final Project: Complete App",
+          "Portfolio and Freelancing"
+        ]
+      }
+    ],
+    "roadmap": [
+      { "step": 1, "title": "React Native Setup", "desc": "Environment setup and basics" },
+      { "step": 2, "title": "Components & State", "desc": "Build UI components and manage state" },
+      { "step": 3, "title": "API Integration", "desc": "Connect to backends and databases" },
+      { "step": 4, "title": "Advanced Features", "desc": "Push notifications, maps, camera" },
+      { "step": 5, "title": "Flutter", "desc": "Learn Flutter cross-platform development" },
+      { "step": 6, "title": "Final Project & Publish", "desc": "Build complete app and publish" }
+    ]
+  },
+  {
+    "id": "cybersecurity",
+    "title": "Cybersecurity",
+    "fullTitle": "Cybersecurity & Ethical Hacking",
+    "duration": "4 Months",
+    "icon": "fa-shield-alt",
+    "color": "#E11D48",
+    "fee": "PKR 11,000 / Month",
+    "totalFee": "PKR 44,000",
+    "level": "Intermediate to Advanced",
+    "certification": "Zenith Academy Cybersecurity Certificate",
+    "language": "English",
+    "mode": "Offline",
+    "seats": "15 per batch",
+    "description": "Cybersecurity & Ethical Hacking is a 4-month course covering network security, penetration testing, ethical hacking, threat analysis, and cybersecurity best practices. Students learn to protect systems from cyber threats and conduct security assessments professionally.",
+    "objectives": [
+      "Understand cybersecurity fundamentals and threats",
+      "Perform ethical hacking and penetration testing",
+      "Use Kali Linux and security tools",
+      "Conduct vulnerability assessments",
+      "Implement security measures and policies",
+      "Prepare for CompTIA Security+ certification"
+    ],
+    "eligibility": "Intermediate or above. Background in IT and networking preferred.",
+    "careerProspects": [
+      "Security Analyst",
+      "Penetration Tester",
+      "Security Engineer",
+      "Cybersecurity Consultant",
+      "Network Security Administrator",
+      "Incident Response Specialist"
+    ],
+    "syllabus": [
+      {
+        "month": "Month 1",
+        "title": "Cybersecurity Fundamentals",
+        "topics": [
+          "Introduction to Cybersecurity",
+          "Common Threats and Attacks",
+          "Security Policies and Procedures",
+          "Cryptography Basics",
+          "Network Security Fundamentals",
+          "Linux Command Line Basics",
+          "Kali Linux Setup"
+        ]
+      },
+      {
+        "month": "Month 2",
+        "title": "Ethical Hacking",
+        "topics": [
+          "Ethical Hacking Methodology",
+          "Information Gathering and Reconnaissance",
+          "Network Scanning and Enumeration",
+          "Vulnerability Assessment",
+          "Web Application Security",
+          "SQL Injection and XSS",
+          "Social Engineering and Phishing"
+        ]
+      },
+      {
+        "month": "Month 3",
+        "title": "Penetration Testing",
+        "topics": [
+          "Metasploit Framework",
+          "Exploitation and Payloads",
+          "Post-Exploitation Techniques",
+          "Wireless Network Security",
+          "Windows and Linux Security",
+          "Security Tools: Nmap, Burp Suite, Wireshark",
+          "Reporting and Documentation"
+        ]
+      },
+      {
+        "month": "Month 4",
+        "title": "Advanced Security & Certification Prep",
+        "topics": [
+          "Firewall Configuration",
+          "Intrusion Detection Systems (IDS)",
+          "Security Awareness Training",
+          "Incident Response and Recovery",
+          "CompTIA Security+ Exam Prep",
+          "Final Project: Security Assessment",
+          "Career Guidance"
+        ]
+      }
+    ],
+    "roadmap": [
+      { "step": 1, "title": "Cybersecurity Basics", "desc": "Fundamentals of security" },
+      { "step": 2, "title": "Ethical Hacking", "desc": "Methodology and tools" },
+      { "step": 3, "title": "Penetration Testing", "desc": "Hands-on security testing" },
+      { "step": 4, "title": "Network Security", "desc": "Protect networks and systems" },
+      { "step": 5, "title": "Reporting", "desc": "Document and present findings" },
+      { "step": 6, "title": "Certification Prep", "desc": "Get CompTIA Security+" }
+    ]
+  },
+  {
+    "id": "basic-computer",
+    "title": "Basic Computer",
+    "fullTitle": "Basic Computer Course",
+    "duration": "2 Months",
+    "icon": "fa-computer",
+    "color": "#74348F",
+    "fee": "PKR 5,000 / Month",
+    "totalFee": "PKR 10,000",
+    "level": "Beginner",
+    "certification": "Zenith Academy Basic Computer Certificate",
+    "language": "English/Hindi",
+    "mode": "Offline + Online",
+    "seats": "30 per batch",
+    "description": "Learn computer fundamentals, Windows basics, file management, internet usage, email, typing, and essential digital skills through practical guided classes.",
+    "objectives": [
+      "Understand computer hardware and software fundamentals",
+      "Navigate Windows operating system and manage files confidently",
+      "Build typing speed and keyboard shortcut proficiency",
+      "Use internet browsers, search engines, and email safely",
+      "Get started with essential documents and digital tools"
+    ],
+    "eligibility": "Open to beginners and students of any grade. No prior computer knowledge required.",
+    "careerProspects": [
+      "Computer Operator",
+      "Office Assistant",
+      "Data Entry Beginner",
+      "Digital Literacy Foundation"
+    ],
+    "syllabus": [
+      {
+        "month": "Month 1",
+        "title": "Computer & Windows Fundamentals",
+        "topics": [
+          "Introduction to Computers and Peripherals",
+          "Windows Desktop, Settings and File Management",
+          "Typing Practice and Keyboard Shortcuts",
+          "Notepad, WordPad and Paint Basics"
+        ]
+      },
+      {
+        "month": "Month 2",
+        "title": "Internet, Email & Essential Office Tools",
+        "topics": [
+          "Web Browsers and Safe Internet Usage",
+          "Creating and Managing Email Accounts",
+          "Introduction to MS Word and Document Formatting",
+          "Practical Assessment and Certification"
+        ]
+      }
+    ],
+    "roadmap": [
+      { "step": 1, "title": "Computer Basics", "desc": "Hardware, software, and Windows navigation" },
+      { "step": 2, "title": "Typing & Files", "desc": "Keyboard speed and folder organization" },
+      { "step": 3, "title": "Internet & Email", "desc": "Safe browsing and email communication" },
+      { "step": 4, "title": "Essential Tools", "desc": "Introductory office documents and practical test" }
+    ]
+  }
+]

@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /student/profile
+Disallow: /student/logout
+
+Sitemap: https://zenithacademy.com/sitemap.xml

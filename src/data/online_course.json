@@ -1,0 +1,46 @@
+[
+  {
+    "id": "online-basic-computer",
+    "title": "Basic Computer",
+    "fullTitle": "Online Basic Computer Course",
+    "duration": "2 Months",
+    "icon": "fa-computer",
+    "color": "#74348F",
+    "level": "Beginner",
+    "mode": "Online",
+    "description": "Learn computer fundamentals, Windows basics, file management, internet usage, email, and essential digital skills through live online classes."
+  },
+  {
+    "id": "online-ms-office",
+    "title": "MS Office",
+    "fullTitle": "Online Microsoft Office Course",
+    "duration": "3 Months",
+    "icon": "fa-file-word",
+    "color": "#7C3899",
+    "level": "Beginner to Intermediate",
+    "mode": "Online",
+    "description": "Build practical skills in MS Word, Excel, PowerPoint, Google Workspace, document formatting, spreadsheets, presentations, and office productivity."
+  },
+  {
+    "id": "online-web-development",
+    "title": "Web Development",
+    "fullTitle": "Online Web Development Course",
+    "duration": "4 Months",
+    "icon": "fa-code",
+    "color": "#E11D48",
+    "level": "Intermediate",
+    "mode": "Online",
+    "description": "Learn HTML, CSS, JavaScript, Bootstrap, responsive layouts, and project-based website development with guided online practice."
+  },
+  {
+    "id": "online-graphic-design",
+    "title": "Graphic Design",
+    "fullTitle": "Online Graphic Design Course",
+    "duration": "3 Months",
+    "icon": "fa-pen-nib",
+    "color": "#64267E",
+    "level": "Beginner",
+    "mode": "Online",
+    "description": "Learn design principles, social media posts, banners, branding basics, Canva workflows, and professional visual content creation online."
+  }
+]
