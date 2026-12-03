@@ -3,4 +3,4 @@ Allow: /
 Disallow: /student/profile
 Disallow: /student/logout
 
-Sitemap: https://zenithacademy.com/sitemap.xml
+Sitemap: https://zenith-computer-academy.onrender.com/sitemap.xml
